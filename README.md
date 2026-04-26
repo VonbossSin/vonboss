@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=true&width=500&height=35&lines=D%C3%A9veloppeur+Full-Stack;Fondateur+de+VB+Cr%C3%A9ation;Python+%7C+TypeScript+%7C+React+%7C+IA" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&repeat=true&width=500&height=35&lines=D%C3%A9veloppeur+Full-Stack;Fondateur+de+VBCreation;Python+%7C+TypeScript+%7C+React+%7C+IA" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 
 ```
 > Developpeur passionne par le web, l'IA et la finance
-> Fondateur de VB Creation — vbcreation.io
+> Fondateur de VBCreation — vbcreation.io
 > Toujours en train d'apprendre et de construire
 ```
 
@@ -58,7 +58,7 @@ Trois simulateurs (interets composes, credit immobilier, modele bancaire) avec g
 
 ---
 
-#### Bot Trading Crypto IA
+#### CortiA
 > Systeme de trading automatise avec ML avance
 
 <p align="center">
